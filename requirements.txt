@@ -1,0 +1,11 @@
+streamlit>=1.46
+pandas
+numpy
+scikit-learn
+pypdf
+reportlab
+google-genai
+python-dotenv
+chromadb
+langchain-community
+joblib

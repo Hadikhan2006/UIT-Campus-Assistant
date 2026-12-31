@@ -1,0 +1,27 @@
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+.venv-local/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated databases and indexes
+vector_db/*
+!vector_db/.keep
+
+# IDE temporary files
+.vscode/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
+Thumbs.db

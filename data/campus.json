@@ -1,0 +1,723 @@
+{
+ "semesters": {
+  "1": [
+   {
+    "code": "CSC-101",
+    "name": "Introduction to Computing",
+    "credits": "3",
+    "units": "Computer systems;Number systems;Operating system basics;Internet and web;Computing and society"
+   },
+   {
+    "code": "CSC-102",
+    "name": "Programming Fundamentals",
+    "credits": "4",
+    "units": "Problem solving and flowcharts;Data types and operators;Selection and loops;Functions and arrays;Pointers and files"
+   },
+   {
+    "code": "ASC-116",
+    "name": "Applied Physics",
+    "credits": "3",
+    "units": "Electrostatics;DC circuits;Magnetism;Semiconductors;Waves and optics"
+   },
+   {
+    "code": "HSC-121",
+    "name": "Communication Skills",
+    "credits": "3",
+    "units": "Communication process;Listening and speaking;Presentations;Group discussion;Professional etiquette"
+   },
+   {
+    "code": "HSC-102/103",
+    "name": "Islamic Studies / Ethics",
+    "credits": "2",
+    "units": "Foundations;Moral values;Social responsibility;Professional ethics;Contemporary issues"
+   }
+  ],
+  "2": [
+   {
+    "code": "CSC-103",
+    "name": "Object Oriented Programming",
+    "credits": "4",
+    "units": "Classes and objects;Encapsulation;Inheritance;Polymorphism;Exceptions and templates"
+   },
+   {
+    "code": "CSC-108",
+    "name": "Discrete Structures",
+    "credits": "3",
+    "units": "Logic and proofs;Sets and functions;Counting;Relations;Graphs and trees"
+   },
+   {
+    "code": "CSC-111",
+    "name": "Digital Logic Design",
+    "credits": "3",
+    "units": "Number codes;Boolean algebra;Combinational circuits;Sequential circuits;Registers and counters"
+   },
+   {
+    "code": "ASC-111",
+    "name": "Calculus and Analytical Geometry",
+    "credits": "3",
+    "units": "Limits;Differentiation;Applications of derivatives;Integration;Analytical geometry"
+   },
+   {
+    "code": "HSC-111",
+    "name": "English Composition and Comprehension",
+    "credits": "3",
+    "units": "Grammar;Reading comprehension;Paragraph writing;Essay writing;Editing"
+   },
+   {
+    "code": "HSC-105",
+    "name": "Pakistan Studies",
+    "credits": "2",
+    "units": "Historical background;Independence movement;Constitution;Geography;Economy and society"
+   }
+  ],
+  "3": [
+   {
+    "code": "CSC-201",
+    "name": "Data Structures and Algorithms",
+    "credits": "4",
+    "units": "Arrays and linked lists;Stacks and queues;Trees;Graphs;Searching and sorting"
+   },
+   {
+    "code": "CSE-101",
+    "name": "Software Engineering Principles",
+    "credits": "3",
+    "units": "Software processes;Agile methods;Requirements and design overview;Testing overview;Maintenance"
+   },
+   {
+    "code": "ASC-112",
+    "name": "Linear Algebra",
+    "credits": "3",
+    "units": "Matrices;Linear systems;Vector spaces;Eigenvalues;Linear transformations"
+   },
+   {
+    "code": "HSC-211",
+    "name": "Technical and Business Writing",
+    "credits": "3",
+    "units": "Technical style;Emails and memos;Reports;Proposals;Documentation"
+   },
+   {
+    "code": "CSC-204",
+    "name": "Database Systems",
+    "credits": "4",
+    "units": "ER modelling;Relational model;SQL;Normalization;Transactions"
+   }
+  ],
+  "4": [
+   {
+    "code": "CSC-303",
+    "name": "Computer Organization and Assembly Language",
+    "credits": "4",
+    "units": "Processor organization;Instruction sets;Addressing modes;Procedures and stack;Memory and I/O"
+   },
+   {
+    "code": "CSC-301",
+    "name": "Design and Analysis of Algorithms",
+    "credits": "3",
+    "units": "Asymptotic analysis;Divide and conquer;Greedy methods;Dynamic programming;NP-completeness"
+   },
+   {
+    "code": "CSE-202",
+    "name": "Software Requirements Engineering",
+    "credits": "3",
+    "units": "Elicitation;Analysis and modelling;Specification (SRS);Validation;Requirements management"
+   },
+   {
+    "code": "ASC-211",
+    "name": "Multivariate Calculus",
+    "credits": "3",
+    "units": "Vectors;Partial derivatives;Multiple integrals;Vector fields;Theorems of vector calculus"
+   },
+   {
+    "code": "CSC-304",
+    "name": "Artificial Intelligence",
+    "credits": "4",
+    "units": "Intelligent agents;Search;Knowledge representation;Machine learning basics;Applications"
+   },
+   {
+    "code": "HSC-110",
+    "name": "Civics and Community Engagement",
+    "credits": "2",
+    "units": "Citizenship;Rights and duties;Diversity;Community needs;Service project"
+   }
+  ],
+  "5": [
+   {
+    "code": "CNS-301",
+    "name": "Computer Networks",
+    "credits": "4",
+    "units": "Network models;Data link layer;IP and routing;TCP and UDP;Application protocols"
+   },
+   {
+    "code": "CSE-203",
+    "name": "Software Design and Architecture",
+    "credits": "4",
+    "units": "Design principles;UML;Design patterns;Architectural styles;Quality attributes"
+   },
+   {
+    "code": "CSC-203",
+    "name": "Operating Systems",
+    "credits": "4",
+    "units": "Processes and threads;Scheduling;Synchronization and deadlocks;Memory management;File systems"
+   },
+   {
+    "code": "ASC-201",
+    "name": "Probability and Statistics",
+    "credits": "3",
+    "units": "Descriptive statistics;Probability;Random variables;Distributions;Hypothesis testing"
+   },
+   {
+    "code": "Elective",
+    "name": "Domain Elective I",
+    "credits": "3",
+    "units": ""
+   }
+  ],
+  "6": [
+   {
+    "code": "CSE-301",
+    "name": "Software Construction and Development",
+    "credits": "3",
+    "units": "Coding standards;Version control;APIs and reuse;Debugging;Refactoring"
+   },
+   {
+    "code": "CNS-302",
+    "name": "Information Security",
+    "credits": "3",
+    "units": "Security goals;Cryptography;Authentication;Software vulnerabilities;Security management"
+   },
+   {
+    "code": "MSC-203",
+    "name": "Principles of Management",
+    "credits": "3",
+    "units": "Planning;Organizing;Leading;Controlling;Decision making"
+   },
+   {
+    "code": "CSE-401",
+    "name": "Parallel and Distributed Computing",
+    "credits": "3",
+    "units": "Parallel architectures;Threads;Message passing;Distributed systems;Performance"
+   },
+   {
+    "code": "CSE-304",
+    "name": "Software Project Management",
+    "credits": "3",
+    "units": "Planning;Estimation;Scheduling;Risk management;Team management"
+   },
+   {
+    "code": "Elective",
+    "name": "Domain Elective II",
+    "credits": "3",
+    "units": ""
+   }
+  ],
+  "7": [
+   {
+    "code": "CSE-303",
+    "name": "Software Quality Engineering",
+    "credits": "3",
+    "units": "Quality models;Reviews and inspections;Test design;Test automation;Metrics"
+   },
+   {
+    "code": "MSC-301",
+    "name": "Technopreneurship",
+    "credits": "3",
+    "units": "Ideas and opportunities;Business model;Market validation;Funding;Pitching"
+   },
+   {
+    "code": "Elective",
+    "name": "Domain Elective III",
+    "credits": "3",
+    "units": ""
+   },
+   {
+    "code": "Elective",
+    "name": "Domain Elective IV",
+    "credits": "3",
+    "units": ""
+   },
+   {
+    "code": "Elective",
+    "name": "Domain Elective V",
+    "credits": "3",
+    "units": ""
+   },
+   {
+    "code": "CSE-496",
+    "name": "Capstone Project I",
+    "credits": "3",
+    "units": ""
+   }
+  ],
+  "8": [
+   {
+    "code": "HSC-311",
+    "name": "Computing Professional Practices",
+    "credits": "3",
+    "units": "Professional ethics;Computing law;Intellectual property;Privacy;Social impact"
+   },
+   {
+    "code": "MSC-202",
+    "name": "Principles of Marketing",
+    "credits": "3",
+    "units": "Marketing concept;Consumer behaviour;Segmentation;Marketing mix;Digital marketing"
+   },
+   {
+    "code": "Elective",
+    "name": "Domain Elective VI",
+    "credits": "3",
+    "units": ""
+   },
+   {
+    "code": "CSC-497",
+    "name": "Capstone Project II",
+    "credits": "3",
+    "units": ""
+   }
+  ]
+ },
+ "faculty": [
+  {
+   "Faculty Name": "Dr. Sample Ahmed",
+   "Department": "Computer Science",
+   "Designation": "Professor and HOD",
+   "Room": "CS-101",
+   "Email": "ahmed@example.edu",
+   "Office Hours": "Mon/Wed 2-4 PM"
+  },
+  {
+   "Faculty Name": "Dr. Sample Hina",
+   "Department": "Computer Science",
+   "Designation": "Associate Professor",
+   "Room": "CS-104",
+   "Email": "hina@example.edu",
+   "Office Hours": "Tue/Thu 10-12"
+  },
+  {
+   "Faculty Name": "Mr. Sample Bilal",
+   "Department": "Computer Science",
+   "Designation": "Assistant Professor",
+   "Room": "CS-108",
+   "Email": "bilal@example.edu",
+   "Office Hours": "Mon/Fri 3-5 PM"
+  },
+  {
+   "Faculty Name": "Ms. Sample Fatima",
+   "Department": "Computer Science",
+   "Designation": "Lecturer",
+   "Room": "CS-110",
+   "Email": "fatima@example.edu",
+   "Office Hours": "Wed/Fri 11-1"
+  },
+  {
+   "Faculty Name": "Mr. Sample Usman",
+   "Department": "Computer Science",
+   "Designation": "Lecturer",
+   "Room": "CS-112",
+   "Email": "usman@example.edu",
+   "Office Hours": "Tue 2-4 PM"
+  },
+  {
+   "Faculty Name": "Ms. Sample Ayesha",
+   "Department": "Computer Science",
+   "Designation": "Lab Instructor",
+   "Room": "LAB-2",
+   "Email": "ayesha@example.edu",
+   "Office Hours": "Daily 12-1 PM"
+  },
+  {
+   "Faculty Name": "Dr. Sample Raza",
+   "Department": "Electrical Engineering",
+   "Designation": "Professor and HOD",
+   "Room": "EE-201",
+   "Email": "raza@example.edu",
+   "Office Hours": "Mon/Wed 10-12"
+  },
+  {
+   "Faculty Name": "Mr. Sample Imran",
+   "Department": "Engineering Technology",
+   "Designation": "Assistant Professor",
+   "Room": "ET-15",
+   "Email": "imran@example.edu",
+   "Office Hours": "Thu 2-4 PM"
+  },
+  {
+   "Faculty Name": "Dr. Sample Sana",
+   "Department": "Management and Social Sciences",
+   "Designation": "Professor and HOD",
+   "Room": "MS-301",
+   "Email": "sana@example.edu",
+   "Office Hours": "Tue/Fri 2-4 PM"
+  },
+  {
+   "Faculty Name": "Ms. Sample Zara",
+   "Department": "Management and Social Sciences",
+   "Designation": "Lecturer",
+   "Room": "MS-305",
+   "Email": "zara@example.edu",
+   "Office Hours": "Wed 10-12"
+  }
+ ],
+ "books": [
+  {
+   "Book Title": "Software Engineering, 10th ed.",
+   "Author": "Ian Sommerville",
+   "Category": "Software Engineering",
+   "Rack": "SE-01",
+   "Avail/Total": "9/12",
+   "ISBN": "978-0133943030"
+  },
+  {
+   "Book Title": "Software Engineering: A Practitioner's Approach, 9th ed.",
+   "Author": "Pressman, Maxim",
+   "Category": "Software Engineering",
+   "Rack": "SE-02",
+   "Avail/Total": "12/16",
+   "ISBN": "978-1259872976"
+  },
+  {
+   "Book Title": "Software Requirements, 3rd ed.",
+   "Author": "Wiegers, Beatty",
+   "Category": "Requirements",
+   "Rack": "SE-03",
+   "Avail/Total": "15/20",
+   "ISBN": "978-0735679665"
+  },
+  {
+   "Book Title": "Design Patterns",
+   "Author": "Gamma, Helm, Johnson, Vlissides",
+   "Category": "Design",
+   "Rack": "SE-04",
+   "Avail/Total": "18/24",
+   "ISBN": "978-0201633610"
+  },
+  {
+   "Book Title": "Clean Architecture",
+   "Author": "Robert C. Martin",
+   "Category": "Design",
+   "Rack": "SE-05",
+   "Avail/Total": "25/28",
+   "ISBN": "978-0134494166"
+  },
+  {
+   "Book Title": "Software Architecture in Practice, 4th ed.",
+   "Author": "Bass, Clements, Kazman",
+   "Category": "Design",
+   "Rack": "SE-06",
+   "Avail/Total": "8/12",
+   "ISBN": "978-0136886099"
+  },
+  {
+   "Book Title": "Domain-Driven Design",
+   "Author": "Eric Evans",
+   "Category": "Design",
+   "Rack": "SE-07",
+   "Avail/Total": "11/16",
+   "ISBN": "978-0321125217"
+  },
+  {
+   "Book Title": "Clean Code",
+   "Author": "Robert C. Martin",
+   "Category": "Construction",
+   "Rack": "SE-08",
+   "Avail/Total": "14/20",
+   "ISBN": "978-0132350884"
+  },
+  {
+   "Book Title": "Code Complete, 2nd ed.",
+   "Author": "Steve McConnell",
+   "Category": "Construction",
+   "Rack": "SE-09",
+   "Avail/Total": "21/24",
+   "ISBN": "978-0735619678"
+  },
+  {
+   "Book Title": "Refactoring, 2nd ed.",
+   "Author": "Martin Fowler",
+   "Category": "Construction",
+   "Rack": "SE-10",
+   "Avail/Total": "24/28",
+   "ISBN": "978-0134757599"
+  },
+  {
+   "Book Title": "The Pragmatic Programmer, 20th Anniversary ed.",
+   "Author": "Thomas, Hunt",
+   "Category": "Construction",
+   "Rack": "SE-11",
+   "Avail/Total": "7/12",
+   "ISBN": "978-0135957059"
+  },
+  {
+   "Book Title": "Test-Driven Development: By Example",
+   "Author": "Kent Beck",
+   "Category": "Quality",
+   "Rack": "SE-12",
+   "Avail/Total": "10/16",
+   "ISBN": "978-0321146533"
+  },
+  {
+   "Book Title": "Continuous Delivery",
+   "Author": "Humble, Farley",
+   "Category": "DevOps",
+   "Rack": "SE-13",
+   "Avail/Total": "17/20",
+   "ISBN": "978-0321601919"
+  },
+  {
+   "Book Title": "The Mythical Man-Month",
+   "Author": "Frederick P. Brooks",
+   "Category": "Management",
+   "Rack": "SE-14",
+   "Avail/Total": "20/24",
+   "ISBN": "978-0201835953"
+  },
+  {
+   "Book Title": "Introduction to Algorithms, 4th ed.",
+   "Author": "Cormen, Leiserson, Rivest, Stein",
+   "Category": "Algorithms",
+   "Rack": "SE-15",
+   "Avail/Total": "23/28",
+   "ISBN": "978-0262046305"
+  },
+  {
+   "Book Title": "Database System Concepts, 7th ed.",
+   "Author": "Silberschatz, Korth, Sudarshan",
+   "Category": "Databases",
+   "Rack": "SE-16",
+   "Avail/Total": "6/12",
+   "ISBN": "978-0078022159"
+  },
+  {
+   "Book Title": "Operating System Concepts, 10th ed.",
+   "Author": "Silberschatz, Galvin, Gagne",
+   "Category": "Systems",
+   "Rack": "SE-17",
+   "Avail/Total": "13/16",
+   "ISBN": "978-1119320913"
+  },
+  {
+   "Book Title": "Computer Networks, 5th ed.",
+   "Author": "Tanenbaum, Wetherall",
+   "Category": "Networks",
+   "Rack": "SE-18",
+   "Avail/Total": "16/20",
+   "ISBN": "978-0132126953"
+  },
+  {
+   "Book Title": "Artificial Intelligence: A Modern Approach, 4th ed.",
+   "Author": "Russell, Norvig",
+   "Category": "AI",
+   "Rack": "SE-19",
+   "Avail/Total": "19/24",
+   "ISBN": "978-0134610993"
+  },
+  {
+   "Book Title": "Discrete Mathematics and Its Applications, 8th ed.",
+   "Author": "Kenneth H. Rosen",
+   "Category": "Mathematics",
+   "Rack": "SE-20",
+   "Avail/Total": "22/28",
+   "ISBN": "978-1259676512"
+  },
+  {
+   "Book Title": "Head First Design Patterns, 2nd ed.",
+   "Author": "Freeman, Robson",
+   "Category": "Design",
+   "Rack": "SE-21",
+   "Avail/Total": "9/12",
+   "ISBN": "978-1492078005"
+  },
+  {
+   "Book Title": "Patterns of Enterprise Application Architecture",
+   "Author": "Martin Fowler",
+   "Category": "Design",
+   "Rack": "SE-22",
+   "Avail/Total": "12/16",
+   "ISBN": "978-0321127426"
+  },
+  {
+   "Book Title": "Working Effectively with Legacy Code",
+   "Author": "Michael Feathers",
+   "Category": "Construction",
+   "Rack": "SE-23",
+   "Avail/Total": "15/20",
+   "ISBN": "978-0131177055"
+  },
+  {
+   "Book Title": "The Clean Coder",
+   "Author": "Robert C. Martin",
+   "Category": "Professional Practice",
+   "Rack": "SE-24",
+   "Avail/Total": "18/24",
+   "ISBN": "978-0137081073"
+  },
+  {
+   "Book Title": "Site Reliability Engineering",
+   "Author": "Beyer, Jones, Petoff, Murphy",
+   "Category": "DevOps",
+   "Rack": "SE-25",
+   "Avail/Total": "25/28",
+   "ISBN": "978-1491929124"
+  },
+  {
+   "Book Title": "The DevOps Handbook",
+   "Author": "Kim, Humble, Debois, Willis",
+   "Category": "DevOps",
+   "Rack": "SE-26",
+   "Avail/Total": "8/12",
+   "ISBN": "978-1942788003"
+  },
+  {
+   "Book Title": "Peopleware, 3rd ed.",
+   "Author": "DeMarco, Lister",
+   "Category": "Management",
+   "Rack": "SE-27",
+   "Avail/Total": "11/16",
+   "ISBN": "978-0321934116"
+  },
+  {
+   "Book Title": "Deep Learning",
+   "Author": "Goodfellow, Bengio, Courville",
+   "Category": "AI",
+   "Rack": "SE-28",
+   "Avail/Total": "14/20",
+   "ISBN": "978-0262035613"
+  }
+ ],
+ "exams": [
+  {
+   "Date": "11-Jan-2027",
+   "Time": "9:30 AM - 12:30 PM",
+   "Programme": "BSSE",
+   "Sem": 1,
+   "Subject Code and Name": "CSC-101 Introduction to Computing",
+   "Exam Hall": "Hall 1"
+  },
+  {
+   "Date": "13-Jan-2027",
+   "Time": "9:30 AM - 12:30 PM",
+   "Programme": "BSSE",
+   "Sem": 1,
+   "Subject Code and Name": "CSC-102 Programming Fundamentals",
+   "Exam Hall": "Hall 1"
+  },
+  {
+   "Date": "15-Jan-2027",
+   "Time": "9:30 AM - 12:30 PM",
+   "Programme": "BSSE",
+   "Sem": 1,
+   "Subject Code and Name": "ASC-116 Applied Physics",
+   "Exam Hall": "Hall 1"
+  },
+  {
+   "Date": "12-Jan-2027",
+   "Time": "9:30 AM - 12:30 PM",
+   "Programme": "BSSE",
+   "Sem": 3,
+   "Subject Code and Name": "CSC-201 Data Structures and Algorithms",
+   "Exam Hall": "Hall 3"
+  },
+  {
+   "Date": "14-Jan-2027",
+   "Time": "9:30 AM - 12:30 PM",
+   "Programme": "BSSE",
+   "Sem": 3,
+   "Subject Code and Name": "CSE-101 Software Engineering Principles",
+   "Exam Hall": "Hall 3"
+  },
+  {
+   "Date": "16-Jan-2027",
+   "Time": "9:30 AM - 12:30 PM",
+   "Programme": "BSSE",
+   "Sem": 3,
+   "Subject Code and Name": "ASC-112 Linear Algebra",
+   "Exam Hall": "Hall 3"
+  },
+  {
+   "Date": "11-Jan-2027",
+   "Time": "1:30 - 4:30 PM",
+   "Programme": "BSSE",
+   "Sem": 5,
+   "Subject Code and Name": "CNS-301 Computer Networks",
+   "Exam Hall": "Hall 5"
+  },
+  {
+   "Date": "13-Jan-2027",
+   "Time": "1:30 - 4:30 PM",
+   "Programme": "BSSE",
+   "Sem": 5,
+   "Subject Code and Name": "CSE-203 Software Design and Architecture",
+   "Exam Hall": "Hall 5"
+  },
+  {
+   "Date": "15-Jan-2027",
+   "Time": "1:30 - 4:30 PM",
+   "Programme": "BSSE",
+   "Sem": 5,
+   "Subject Code and Name": "CSC-203 Operating Systems",
+   "Exam Hall": "Hall 5"
+  },
+  {
+   "Date": "12-Jan-2027",
+   "Time": "1:30 - 4:30 PM",
+   "Programme": "BSSE",
+   "Sem": 7,
+   "Subject Code and Name": "CSE-303 Software Quality Engineering",
+   "Exam Hall": "Hall 7"
+  },
+  {
+   "Date": "14-Jan-2027",
+   "Time": "1:30 - 4:30 PM",
+   "Programme": "BSSE",
+   "Sem": 7,
+   "Subject Code and Name": "MSC-301 Technopreneurship",
+   "Exam Hall": "Hall 7"
+  }
+ ],
+ "departments": [
+  {
+   "name": "Department of Computer Science",
+   "faculty": "Faculty of Computing Sciences",
+   "programmes": "BS Software Engineering, BS Computer Science, BS Artificial Intelligence, BS Data Science, BS Cyber Security, MS Computer Science",
+   "head": "Dr. Sample Ahmed",
+   "overview": "Software Engineering studies how to analyse user requirements, then design, build and test software that meets them. It is a 4-year programme of 141 credit hours."
+  },
+  {
+   "name": "Department of Electrical Engineering",
+   "faculty": "Faculty of Engineering and Technology",
+   "programmes": "BE Electrical Engineering (Electronic and Power), BE Computer Systems, MS Electrical Engineering",
+   "head": "Dr. Sample Raza",
+   "overview": "Covers electronics, power and computer systems."
+  },
+  {
+   "name": "Department of Engineering Technology",
+   "faculty": "Faculty of Engineering and Technology",
+   "programmes": "BS Computer Engineering Technology, BS Software Engineering Technology",
+   "head": "Mr. Sample Imran",
+   "overview": "Practice-oriented technology degrees with field training."
+  },
+  {
+   "name": "Department of Management and Social Sciences",
+   "faculty": "Faculty of Management and Social Sciences",
+   "programmes": "BBA, BS Accounting and Finance, MBA",
+   "head": "Dr. Sample Sana",
+   "overview": "Covers business, accounting and social sciences."
+  }
+ ],
+ "notices": [
+  {
+   "date": "01-Dec-2026",
+   "title": "Final exam timetable released",
+   "text": "Fall 2026 finals for BS Software Engineering begin on 11 January 2027."
+  },
+  {
+   "date": "15-Dec-2026",
+   "title": "Library book returns",
+   "text": "Return all issued books before your first final paper."
+  },
+  {
+   "date": "20-Dec-2026",
+   "title": "Capstone progress review",
+   "text": "Capstone groups should bring a working demo and report to their supervisor."
+  }
+ ]
+}
